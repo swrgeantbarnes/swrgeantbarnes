@@ -11,3 +11,9 @@ $\Large\color{#AD5E81}{\textsf{—   ㅤㅤ ⳋ୧ㅤ  ㅤﾟㅤ  ⊹ㅤ  ㅤﾉ
 ㅤ
   
   $\small{\textsf{ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ }}$
+<table align="center">
+  <tr>
+    <td align="center" width="120"><a href=,,,>future sp</a></td>
+    <td align="center" width="120"><a href="https://open.spotify.com/user/31wskibhylkhdfm7omnnwhro6tym?si=4c8e05a4ebdc4958">spotify</a></td>
+  </tr>
+</table>
