@@ -1,7 +1,7 @@
 # notasergeant
 $\small{\textsf{ }}$
 <p align="center">
-Cara
+<img width="400" src="[![pink.png](https://i.postimg.cc/hGwbGS55/pink.png)](https://postimg.cc/p9fnGtxf)" alt="example">
 
 <p align="center">
 $\small{\textsf{ }}$
