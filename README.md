@@ -26,7 +26,7 @@ $\Large\color{#AD5E81}{\textsf{—   ㅤㅤ ⳋ୧ㅤ  ㅤﾟㅤ  ⊹ㅤ  ㅤﾉ
   </thead>
   <tbody>
     <tr>
-      <td><img align="center" width="250px" salt="image" src="ohhh damn"></td>
+      <td><img width="450" height="400" alt="Untitled38_20261228175155" src="https://github.com/user-attachments/assets/4b80d86a-b136-45d0-9397-5ffd596afc2a" /></td>
       <td>
           ㅤ ㅤ ㅤ $\small\color{#46305e}{\textsf{Humans.ㅤ}}$ $\small\color{#bba09e}{\textsf{Forㅤtheㅤ}}$ $\small\color{#b37189}{\textsf{mostㅤpart,ㅤ}}$  <br>     ㅤ ㅤ ㅤ  $\small\color{#bba09e}{\textsf{youㅤareㅤdull}}$ $\small\color{#b37189}{\textsf{ㅤandㅤ}}$ $\small\color{#46305e}{\textsf{blundering.}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#b37189}{\textsf{Butㅤ}}$ $\small\color{#bba09e}{\textsf{occasionallyㅤ}}$ $\small\color{#46305e}{\textsf{y͟o͟u͟ㅤ}}$ $\small\color{#46305e}{\textsf{c͟a͟n͟ㅤ}}$ $\small\color{#b37189}{\textsf{b͟e͟ㅤ}}$ <br>      ㅤ ㅤ ㅤ $\small\color{#b36f88}{\textsf{remarkablyㅤ}}$ $\small\color{#774980}{\textsf{ㅤbrightㅤ}}$ $\small\color{#b4756c}{\textsf{ㅤcreatures.}}$ $\small\color{#c2baae}{\textsf{ㅤ಄}}$
       </td>
