@@ -9,3 +9,7 @@ $\small{\textsf{ }}$
 <p align="center">
 $\Large\color{#AD5E81}{\textsf{°‧ 𓆝ㅤㅤ 𓆟 ㅤㅤ𓆞 ·。}}$
 
+<p align="center">
+$\normalsize\color{#AD5E81}{\textsf{𓏵ㅤㅤMaxㅤ◞ㅤCarterㅤ⌒⌒ㅤㅤ}}$
+  $\normalsize\color{#AD5E81}{\textsf{🐙ㅤ゛ㅤw2int!ㅤㅤㅤㅤ}}$
+  $\normalsize\color{#AD5E81}{\textsf{ㅤㅤㅤㅤㅤㅤFeel free 2 c*h ٩(ˊᗜˋ*)و}}$
