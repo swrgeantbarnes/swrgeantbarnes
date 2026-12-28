@@ -1,7 +1,7 @@
 # notasergeant
 $\small{\textsf{ }}$
 <p align="center">
-<img width="498" height="19" alt="divider-blue" src="https://github.com/user-attachments/assets/0bf2a10e-d2bb-4c62-80e0-473c1c674c15" />
+<img width="498" height="19" alt="divider-blue" src="[![Untitled29-20261228134600.png](https://i.postimg.cc/hGwbGS55/Untitled29-20261228134600.png)](https://postimg.cc/p9fnGtxf)" />
 
 <p align="center">
 $\small{\textsf{ }}$
