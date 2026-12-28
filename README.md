@@ -1,7 +1,7 @@
 # notasergeant
 $\small{\textsf{ }}$
 <p align="center">
-<img width="735" height="356" alt="Untitled30_20261228141631" src="https://github.com/user-attachments/assets/57608401-90d1-4436-a04b-47043d6ca43b" />
+<img width="108" height="336" alt="Untitled30_20261228143011" src="https://github.com/user-attachments/assets/9b94cf0f-28d9-4481-ae8c-226af3e4b738" />
 <p align="center">
 $\small{\textsf{ }}$
 $\color{#c6c8eb}{\textsf{we should fish together, uh?}}$
