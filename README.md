@@ -17,3 +17,19 @@ $\Large\color{#AD5E81}{\textsf{—   ㅤㅤ ⳋ୧ㅤ  ㅤﾟㅤ  ⊹ㅤ  ㅤﾉ
     <td align="center" width="120"><a href="https://open.spotify.com/user/31wskibhylkhdfm7omnnwhro6tym?si=4c8e05a4ebdc4958">spotify</a></td>
   </tr>
 </table>
+   <div id="header"align="center">
+</p>
+<table>
+  <thead>
+    <tr>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img align="center" width="250px" salt="image" src="ohhh damn"></td>
+      <td>
+          ㅤ ㅤ ㅤ $\small\color{#46305e}{\textsf{Humans.ㅤ}}$ $\small\color{#bba09e}{\textsf{Forㅤtheㅤ}}$ $\small\color{#b37189}{\textsf{mostㅤpart,ㅤ}}$  <br>     ㅤ ㅤ ㅤ  $\small\color{#bba09e}{\textsf{youㅤareㅤdull}}$ $\small\color{#b37189}{\textsf{ㅤandㅤ}}$ $\small\color{#46305e}{\textsf{blundering.}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#b37189}{\textsf{Butㅤ}}$ $\small\color{#bba09e}{\textsf{occasionallyㅤ}}$ $\small\color{#46305e}{\textsf{y͟o͟u͟ㅤ}}$ $\small\color{#46305e}{\textsf{c͟a͟n͟ㅤ}}$ $\small\color{#b37189}{\textsf{b͟e͟ㅤ}}$ <br>      ㅤ ㅤ ㅤ $\small\color{#b36f88}{\textsf{remarkablyㅤ}}$ $\small\color{#774980}{\textsf{ㅤbrightㅤ}}$ $\small\color{#b4756c}{\textsf{ㅤcreatures.}}$ $\small\color{#c2baae}{\textsf{ㅤ಄}}$
+      </td>
+    </tr>
+    <table>
+    <tr>
